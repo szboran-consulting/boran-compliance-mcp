@@ -12,6 +12,16 @@ Public, zero-auth, stateless **Model Context Protocol (MCP)** server by [Boran C
 
 ---
 
+
+## Glama MCP Server Directory
+
+[![Boran Compliance MCP Server](https://glama.ai/mcp/servers/szboran-consulting/boran-compliance-mcp/badge)](https://glama.ai/mcp/servers/szboran-consulting/boran-compliance-mcp)
+
+View our official listing on [Glama MCP Servers](https://glama.ai/mcp/servers/szboran-consulting/boran-compliance-mcp), where you can:
+
+- Browse all 13 compliance tools, 4 JSON datasets, and 3 audit prompts and inspect the quality score
+- Test the server online before installing using [MCP Inspector](https://glama.ai/mcp/inspector)
+
 ## Quick Connect
 
 ### Option 1: Remote Streamable HTTP (Recommended — Zero Install)
