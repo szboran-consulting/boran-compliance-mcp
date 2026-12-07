@@ -2,7 +2,8 @@ cff-version: 1.2.0
 title: "Boran EU & Global Cross-Border E-Commerce Compliance MCP Server"
 message: "If you use this MCP server, protocol specification, or compliance benchmark in research, engineering docs, or AI workflows, please cite it using these metadata."
 type: software
-version: "1.2.0"
+version: "1.2.1"
+doi: 10.5281/zenodo.24939955
 date-released: "2026-12-07"
 license: MIT
 url: "https://www.szboran.cn/en/tools/mcp/"
