@@ -1,9 +1,9 @@
 {
-  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-10-17/server.schema.json",
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
   "name": "cn.szboran/boran-compliance-mcp",
-  "title": "Boran Consulting EU & Global Compliance MCP Server",
-  "description": "Live EU VIES VAT checker, EU EOS & UK HMRC EORI validator, France ADEME SYDEREP EPR lookup, UK CDS/PVA, 16-country VAT calculator, 2027 EU Battery Passport, GPSR & 195-country trademark MCP server.",
-  "version": "1.1.0",
+  "title": "Boran Consulting EU & Global E-Commerce Compliance MCP Server",
+  "description": "Zero-auth Streamable HTTP MCP server with 13 tools: live EU VIES VAT, EU EOS & UK HMRC EORI, France ADEME EPR, France SIREN company lookup, 2027 EU Battery Passport, GPSR label builder, error diagnostics & Nice trademark matcher.",
+  "version": "1.2.0",
   "websiteUrl": "https://www.szboran.cn/en/tools/mcp/",
   "repository": {
     "url": "https://github.com/szboran-consulting/boran-compliance-mcp",

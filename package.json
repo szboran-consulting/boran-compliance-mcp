@@ -1,7 +1,7 @@
 {
   "name": "boran-compliance-mcp",
-  "version": "1.1.0",
-  "description": "Zero-dependency MCP server & stdio bridge for EU VIES VAT, EU EOS & UK HMRC EORI, France ADEME SYDEREP EPR, UK CDS/PVA, 16-country VAT calculator, 2027 EU Battery Passport, EU GPSR & 195-country trademarks by Boran Consulting.",
+  "version": "1.2.0",
+  "description": "Zero-dependency MCP server & stdio bridge (13 tools, 4 resources, 3 prompts) for EU VIES VAT, EORI, France ADEME EPR, France SIREN company lookup, 2027 EU Battery Passport, EU GPSR labels, error diagnostics & Nice trademark classes.",
   "type": "module",
   "bin": {
     "boran-compliance-mcp": "./bin/cli.mjs"
