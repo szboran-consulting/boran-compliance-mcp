@@ -1,0 +1,31 @@
+name: MCP Conformance Benchmark CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+  schedule:
+    - cron: '0 2 * * 1'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  conformance-28-vectors:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Setup Node.js 22
+        uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+
+      - name: Check stdio bridge syntax
+        run: node --check bin/cli.mjs
+
+      - name: Run 28-vector MCP conformance & live API benchmark
+        run: node benchmark/run.mjs --endpoint https://www.szboran.cn/mcp

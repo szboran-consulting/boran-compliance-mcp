@@ -5,6 +5,8 @@
 [![MCP Protocol](https://img.shields.io/badge/MCP-2025--03--26-blue)](https://www.szboran.cn/en/tools/mcp/)
 [![Endpoint](https://img.shields.io/badge/Streamable%20HTTP-Live-brightgreen)](https://www.szboran.cn/mcp)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
+[![MCP Benchmark CI](https://github.com/szboran-consulting/boran-compliance-mcp/actions/workflows/benchmark-ci.yml/badge.svg)](https://github.com/szboran-consulting/boran-compliance-mcp/actions/workflows/benchmark-ci.yml)
+[![Protocol Spec & Benchmark](https://img.shields.io/badge/Conformance-28%2F28%20PASS-success)](https://www.szboran.cn/en/tools/benchmark/)
 
 Public, zero-auth, stateless **Model Context Protocol (MCP)** server by [Boran Consulting](https://www.szboran.cn/en/) exposing **13 compliance tools**, **4 structured regulatory resources**, and **3 compliance audit prompts** for Amazon EU/UK, Temu, TikTok Shop, OTTO, Cdiscount, and European hardware exporters.
 
@@ -28,7 +30,7 @@ View our official listing on [Glama MCP Servers](https://glama.ai/mcp/servers/sz
 
 ### Option 1: Remote Streamable HTTP (Recommended — Zero Install)
 
-**Cursor / Antigravity / Windsurf (`mcp.json`)**:
+**Cursor / Antigravity / Windsurf / WorkBuddy (`mcp.json`)**:
 ```json
 {
   "mcpServers": {
