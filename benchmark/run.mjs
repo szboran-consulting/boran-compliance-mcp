@@ -1,4 +1,6 @@
-import { writeFileSync } from 'node:fs';
+import { mkdirSync, writeFileSync } from 'node:fs';
+import { tmpdir } from 'node:os';
+import { join } from 'node:path';
 
 const ENDPOINT = process.env.BORAN_MCP_URL || 'https://www.szboran.cn/mcp';
 
@@ -113,9 +115,17 @@ results.suites.protocolAndLiveEdge = {
   cases: suiteC,
 };
 
-writeFileSync('/tmp/boran-bench/results-2026-12.json', JSON.stringify(results, null, 2));
+const outDir = join(tmpdir(), 'boran-bench');
+mkdirSync(outDir, { recursive: true });
+writeFileSync(join(outDir, 'results-latest.json'), JSON.stringify(results, null, 2));
 console.log(JSON.stringify({
   suiteA: { passed: results.suites.batteryPassport2027.passed, total: results.suites.batteryPassport2027.total, p50Ms: results.suites.batteryPassport2027.p50Ms, p95Ms: results.suites.batteryPassport2027.p95Ms },
   suiteB: { passed: results.suites.deterministicCompliance.passed, total: results.suites.deterministicCompliance.total, disclaimerCoverage: results.suites.deterministicCompliance.disclaimerCoverage, p50Ms: results.suites.deterministicCompliance.p50Ms, p95Ms: results.suites.deterministicCompliance.p95Ms },
   suiteC: { passed: results.suites.protocolAndLiveEdge.passed, total: results.suites.protocolAndLiveEdge.total, p50Ms: results.suites.protocolAndLiveEdge.p50Ms, p95Ms: results.suites.protocolAndLiveEdge.p95Ms },
 }, null, 2));
+
+const allPassed =
+  results.suites.batteryPassport2027.passed === results.suites.batteryPassport2027.total &&
+  results.suites.deterministicCompliance.passed === results.suites.deterministicCompliance.total &&
+  results.suites.protocolAndLiveEdge.passed === results.suites.protocolAndLiveEdge.total;
+if (!allPassed) process.exit(1);
