@@ -126,3 +126,11 @@ Full bilingual quickstart tutorial & live browser playground:
 - 中文 MCP 产品主页与 3 分钟教程：https://www.szboran.cn/tools/mcp/
 - 协议规范、28 向量基准测试与永久 DOI：https://www.szboran.cn/tools/benchmark/
 - 魔搭 ModelScope MCP 广场：https://www.modelscope.cn/mcp/servers/junyu14/boran-compliance-mcp
+- LobeHub MCP：https://lobehub.com/mcp/szboran-consulting-boran-compliance-mcp
+- 精选中文跨境合规实操指南（[全站知识索引 `llms.txt`](https://www.szboran.cn/llms.txt)）：
+  - [欧盟 VAT（VIES）与 EORI 在线实时查号及 MCP 实操](https://www.szboran.cn/guide/eu-vat-vies-eori-free-check-and-compliance-mcp-guide/)
+  - [德国 LUCID / WEEE 与法国 ADEME IDU EPR 查询注册避坑](https://www.szboran.cn/guide/germany-epr-lucid-france-ademe-free-check-and-register-guide/)
+  - [2027 欧盟电池护照（(EU) 2023/1542）适用范围与合规路径](https://www.szboran.cn/guide/eu-battery-passport-2027-requirements-and-service-providers-guide/)
+  - [欧盟 GPSR 欧代合规与五语包装标签自查实操](https://www.szboran.cn/guide/eu-gpsr-authorized-representative-5-language-label-checklist-guide/)
+  - [欧盟 OSS / IOSS 区别与亚马逊对账实操](https://www.szboran.cn/guide/eu-oss-ioss-vat-threshold-and-marketplace-reconciliation-guide/) · [欧洲波兰先发 VAT 与 EORI 起盘实操](https://www.szboran.cn/guide/pan-eu-poland-first-vat-and-eori-launch-playbook-guide/) · [英国 VAT / GB EORI 与 CDS/PVA 递延清关](https://www.szboran.cn/guide/uk-cds-pva-import-vat-and-gb-eori-self-check-guide/)
+  - [法国 SAS/SARL 与美国 50 州公司对照](https://www.szboran.cn/guide/france-sas-and-us-company-registration-guide-for-chinese-sellers/) · [香港/英国/德国/波兰公司选型对照](https://www.szboran.cn/guide/hk-uk-germany-poland-overseas-company-comparison-guide/) · [美国商标 USPTO 与品牌备案](https://www.szboran.cn/guide/us-trademark-uspto-registration-and-amazon-brand-registry-guide/) · [欧美英日外观专利与防跟卖](https://www.szboran.cn/guide/eu-us-uk-jp-design-patent-timeline-and-brand-protection-guide/)
