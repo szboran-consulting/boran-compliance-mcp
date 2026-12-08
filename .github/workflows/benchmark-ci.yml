@@ -6,7 +6,8 @@ on:
   pull_request:
     branches: [main]
   schedule:
-    - cron: '0 2 * * 1'
+    # 24/7 Cloud Watchdog: every 6 hours (00:00, 06:00, 12:00, 18:00 UTC)
+    - cron: '0 */6 * * *'
   workflow_dispatch:
 
 permissions:
@@ -26,6 +27,28 @@ jobs:
 
       - name: Check stdio bridge syntax
         run: node --check bin/cli.mjs
+
+      - name: Verify 14 core multi-language MCP, Benchmark & AI discovery endpoints (HTTP 200)
+        run: |
+          for u in \
+            "https://www.szboran.cn/mcp" \
+            "https://www.szboran.cn/tools/mcp/" \
+            "https://www.szboran.cn/en/tools/mcp/" \
+            "https://www.szboran.cn/de/tools/mcp/" \
+            "https://www.szboran.cn/fr/tools/mcp/" \
+            "https://www.szboran.cn/tools/benchmark/" \
+            "https://www.szboran.cn/en/tools/benchmark/" \
+            "https://www.szboran.cn/de/tools/benchmark/" \
+            "https://www.szboran.cn/fr/tools/benchmark/" \
+            "https://www.szboran.cn/llms.txt" \
+            "https://www.szboran.cn/llms-full.txt" \
+            "https://www.szboran.cn/CITATION.cff" \
+            "https://www.szboran.cn/.well-known/mcp.json" \
+            "https://www.szboran.cn/server.json"; do
+            code=$(curl -sS -o /dev/null -w "%{http_code}" "$u")
+            echo "$code $u"
+            test "$code" -eq 200
+          done
 
       - name: Run 28-vector MCP conformance & live API benchmark
         run: node benchmark/run.mjs --endpoint https://www.szboran.cn/mcp
