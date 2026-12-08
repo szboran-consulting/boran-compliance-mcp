@@ -1,6 +1,6 @@
 {
   "name": "boran-compliance-mcp",
-  "version": "1.2.0",
+  "version": "1.2.1",
   "description": "Zero-dependency MCP server & stdio bridge (13 tools, 4 resources, 3 prompts) for EU VIES VAT, EORI, France ADEME EPR, France SIREN company lookup, 2027 EU Battery Passport, EU GPSR labels, error diagnostics & Nice trademark classes.",
   "type": "module",
   "bin": {
@@ -35,5 +35,8 @@
   "repository": {
     "type": "git",
     "url": "https://github.com/szboran-consulting/boran-compliance-mcp.git"
+  },
+  "publishConfig": {
+    "access": "public"
   }
 }
