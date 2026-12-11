@@ -187,3 +187,6 @@ Full bilingual quickstart tutorial & live browser playground:
   - [马来西亚电器核准实操：能源委员会 CoA、SIRIM-ST 标识与受管制清单](https://www.szboran.cn/guide/my-st-sirim-electrical-coa-label-guide/)
   - [泰国 TISI 强制标准实操：第 20、21 条许可与工业标准标志](https://www.szboran.cn/guide/th-tisi-compulsory-standard-license-guide/)
   - [菲律宾 ICC 进口商品清关实操：强制 PNS、BPS 与 PS 许可证](https://www.szboran.cn/guide/ph-bps-icc-import-commodity-clearance-guide/)
+  - [南非 NRCS 强制规范实操：VC 清单、授权书 LoA 与境内申请人](https://www.szboran.cn/guide/za-nrcs-compulsory-specification-loa-guide/)
+  - [印度 FSSAI 食品进口实操：中央许可、FICS 清关与无异议证明](https://www.szboran.cn/guide/in-fssai-food-import-license-fics-guide/)
+  - [智利 SEC 电气安全认证实操：DS 298、试验协议与 SEC 标志](https://www.szboran.cn/guide/cl-sec-electrical-safety-certification-guide/)
