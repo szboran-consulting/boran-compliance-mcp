@@ -166,3 +166,6 @@ Full bilingual quickstart tutorial & live browser playground:
   - [澳大利亚现代奴隶制法 2018 实操：报告实体、六个月内交声明与登记册](https://www.szboran.cn/guide/au-modern-slavery-act-2018-statement-guide/)
   - [加州供应链透明度法 SB 657 实操：零售商与制造商网站五项披露](https://www.szboran.cn/guide/us-ca-sb657-supply-chain-transparency-act-guide/)
   - [法国 2017 企业尽职调查法实操：vigilance 计划、员工门槛与民事救济](https://www.szboran.cn/guide/fr-devoir-de-vigilance-2017-due-diligence-guide/)
+  - [法国 AGEC 未售出非食品销毁禁令实操：L. 541-15-8、捐赠回收路径与 ESPR 分工](https://www.szboran.cn/guide/fr-agec-unsold-nonfood-destruction-ban-guide/)
+  - [CITES 濒危物种贸易实操：附录 I/II/III、进出口许可证与中国濒管办](https://www.szboran.cn/guide/cites-endangered-species-trade-permit-guide/)
+  - [澳大利亚非法采伐禁止法实操：进口尽职调查、2024 年规则与书面系统](https://www.szboran.cn/guide/au-illegal-logging-prohibition-act-import-guide/)
