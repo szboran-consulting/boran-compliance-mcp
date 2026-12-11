@@ -146,3 +146,4 @@ Full bilingual quickstart tutorial & live browser playground:
   - [欧盟网络韧性法案 CRA (EU) 2024/2847 实操：联网硬件分档、2026-09-11 漏洞上报与 2027-12-11 全面适用清单](https://www.szboran.cn/guide/eu-cyber-resilience-act-cra-2024-2847-connected-product-compliance-guide/)
   - [欧盟数据法案 Data Act (EU) 2023/2854 实操：联网产品 2026-09-12 数据可获取设计、售前告知与第三方共享清单](https://www.szboran.cn/guide/eu-data-act-2023-2854-connected-product-data-access-guide/)
   - [欧盟强迫劳动产品禁令 (EU) 2024/3015 实操：投放与远程销售、调查时限与海关扣留清单](https://www.szboran.cn/guide/eu-forced-labour-regulation-2024-3015-product-ban-guide/)
+  - [欧盟企业可持续尽职调查指令 CSDDD (EU) 2024/1760 实操：现行门槛、活动链、识别评估与金钱罚则清单](https://www.szboran.cn/guide/eu-csddd-2024-1760-corporate-sustainability-due-diligence-guide/)
