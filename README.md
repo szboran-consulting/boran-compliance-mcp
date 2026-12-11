@@ -178,3 +178,6 @@ Full bilingual quickstart tutorial & live browser playground:
   - [土耳其 KKDIK 实操：分档注册、土耳其境内代理人与 2026 年 12 月延期窗口](https://www.szboran.cn/guide/tr-kkdik-chemical-registration-or-guide/)
   - [加拿大 CCPSA 实操：第 14 条事件报告、两日通报与十日书面报告](https://www.szboran.cn/guide/ca-ccpsa-consumer-product-incident-reporting-guide/)
   - [加州 SB 253 / SB 261 实操：范围 1·2 披露、范围 3 与财务风险报告的法院边界](https://www.szboran.cn/guide/us-ca-sb253-sb261-climate-disclosure-guide/)
+  - [新加坡资源可持续法实操：包装申报、3R 计划与饮料容器押金标识](https://www.szboran.cn/guide/sg-rsa-packaging-reporting-3r-plan-guide/)
+  - [日本供应链尊重人权指南实操：政策承诺、影响识别与 2023 年实务参考资料](https://www.szboran.cn/guide/jp-meti-human-rights-due-diligence-guidelines-guide/)
+  - [印度 BIS 强制认证实操：质量管制令、ISI 标志、CRS 与境外制造商授权代表](https://www.szboran.cn/guide/in-bis-compulsory-certification-qco-fmcs-guide/)
