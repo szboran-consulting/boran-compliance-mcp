@@ -151,3 +151,6 @@ Full bilingual quickstart tutorial & live browser playground:
   - [PFAS 限制总表：法国 2025-188、欧盟 PFHxA（(EU) 2024/2462）与投放节点](https://www.szboran.cn/guide/eu-france-pfas-2025-188-pfhxa-2024-2462-guide/)
   - [欧盟建筑产品新法规 (EU) 2024/3110 实操：性能声明、CE 与数字产品护照](https://www.szboran.cn/guide/eu-cpr-2024-3110-construction-products-dopc-dpp-guide/)
   - [欧盟维修权指令 (EU) 2024/1799 实操：附件 II、制造商维修义务与信息表](https://www.szboran.cn/guide/eu-right-to-repair-2024-1799-annex-ii-guide/)
+  - [欧盟 NIS2 (EU) 2022/2555 实操：关键/重要实体、制造业附件 II 与事件通报时限](https://www.szboran.cn/guide/eu-nis2-2022-2555-essential-important-entities-guide/)
+  - [欧盟人工智能法案 (EU) 2024/1689 实操：产品内嵌高风险 AI、附件 I 节点与透明度](https://www.szboran.cn/guide/eu-ai-act-2024-1689-high-risk-product-annex-i-guide/)
+  - [欧盟关键原材料法规 CRMA (EU) 2024/1252 实操：战略原材料、2030 基准与大公司供应链风险准备](https://www.szboran.cn/guide/eu-critical-raw-materials-act-2024-1252-strategic-supply-guide/)
