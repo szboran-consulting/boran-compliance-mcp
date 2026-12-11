@@ -157,3 +157,6 @@ Full bilingual quickstart tutorial & live browser playground:
   - [美国 UFLPA 实操：可反驳推定、实体清单与 CBP 扣留材料](https://www.szboran.cn/guide/us-uflpa-cbp-entity-list-detention-guide/)
   - [欧盟企业可持续报告指令 CSRD (EU) 2022/2464 实操：现行门槛、价值链信息上限与供应商问卷](https://www.szboran.cn/guide/eu-csrd-2022-2464-sustainability-reporting-supplier-guide/)
   - [欧盟网络安全法 (EU) 2019/881 实操：EUCC 认证、自愿框架与和 CRA 的分工](https://www.szboran.cn/guide/eu-cybersecurity-act-2019-881-eucc-certification-guide/)
+  - [德国供应链尽职调查法 LkSG 实操：现行效力、BAFA 实务与供应商问卷](https://www.szboran.cn/guide/de-lksg-supply-chain-due-diligence-supplier-guide/)
+  - [加拿大 S-211 实操：供应链报告、进口禁止与供应商问卷](https://www.szboran.cn/guide/ca-s211-forced-labour-supply-chains-report-guide/)
+  - [欧盟微塑料限制 (EU) 2023/2055 实操：有意添加的合成聚合物微颗粒与分阶段投放节点](https://www.szboran.cn/guide/eu-reach-microplastics-2023-2055-restriction-guide/)
