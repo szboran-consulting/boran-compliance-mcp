@@ -160,3 +160,6 @@ Full bilingual quickstart tutorial & live browser playground:
   - [德国供应链尽职调查法 LkSG 实操：现行效力、BAFA 实务与供应商问卷](https://www.szboran.cn/guide/de-lksg-supply-chain-due-diligence-supplier-guide/)
   - [加拿大 S-211 实操：供应链报告、进口禁止与供应商问卷](https://www.szboran.cn/guide/ca-s211-forced-labour-supply-chains-report-guide/)
   - [欧盟微塑料限制 (EU) 2023/2055 实操：有意添加的合成聚合物微颗粒与分阶段投放节点](https://www.szboran.cn/guide/eu-reach-microplastics-2023-2055-restriction-guide/)
+  - [英国现代奴隶制法 2015 第 54 条实操：年度声明、首页链接与董事会批准](https://www.szboran.cn/guide/uk-modern-slavery-act-2015-s54-statement-guide/)
+  - [挪威透明度法 Åpenhetsloven 实操：尽职调查、6 月 30 日公开说明与信息公开请求](https://www.szboran.cn/guide/no-apenhetsloven-transparency-act-supplier-guide/)
+  - [美国雷斯法案实操：植物产品进口申报、APHIS 声明与应有注意](https://www.szboran.cn/guide/us-lacey-act-plant-product-import-declaration-guide/)
