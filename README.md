@@ -154,3 +154,6 @@ Full bilingual quickstart tutorial & live browser playground:
   - [欧盟 NIS2 (EU) 2022/2555 实操：关键/重要实体、制造业附件 II 与事件通报时限](https://www.szboran.cn/guide/eu-nis2-2022-2555-essential-important-entities-guide/)
   - [欧盟人工智能法案 (EU) 2024/1689 实操：产品内嵌高风险 AI、附件 I 节点与透明度](https://www.szboran.cn/guide/eu-ai-act-2024-1689-high-risk-product-annex-i-guide/)
   - [欧盟关键原材料法规 CRMA (EU) 2024/1252 实操：战略原材料、2030 基准与大公司供应链风险准备](https://www.szboran.cn/guide/eu-critical-raw-materials-act-2024-1252-strategic-supply-guide/)
+  - [美国 UFLPA 实操：可反驳推定、实体清单与 CBP 扣留材料](https://www.szboran.cn/guide/us-uflpa-cbp-entity-list-detention-guide/)
+  - [欧盟企业可持续报告指令 CSRD (EU) 2022/2464 实操：现行门槛、价值链信息上限与供应商问卷](https://www.szboran.cn/guide/eu-csrd-2022-2464-sustainability-reporting-supplier-guide/)
+  - [欧盟网络安全法 (EU) 2019/881 实操：EUCC 认证、自愿框架与和 CRA 的分工](https://www.szboran.cn/guide/eu-cybersecurity-act-2019-881-eucc-certification-guide/)
