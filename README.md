@@ -184,3 +184,6 @@ Full bilingual quickstart tutorial & live browser playground:
   - [台湾 BSMI 商品检验实操：验证登录、符合性声明与检验标识](https://www.szboran.cn/guide/tw-bsmi-commodity-inspection-rpc-guide/)
   - [印尼 SNI 强制认证实操：自愿与强制、SPPT 与 SNI 标志](https://www.szboran.cn/guide/id-sni-compulsory-certification-sppt-guide/)
   - [越南商品标示政令实操：越语强制项、责任主体与原产地写法](https://www.szboran.cn/guide/vn-decree-43-goods-labeling-origin-guide/)
+  - [马来西亚电器核准实操：能源委员会 CoA、SIRIM-ST 标识与受管制清单](https://www.szboran.cn/guide/my-st-sirim-electrical-coa-label-guide/)
+  - [泰国 TISI 强制标准实操：第 20、21 条许可与工业标准标志](https://www.szboran.cn/guide/th-tisi-compulsory-standard-license-guide/)
+  - [菲律宾 ICC 进口商品清关实操：强制 PNS、BPS 与 PS 许可证](https://www.szboran.cn/guide/ph-bps-icc-import-commodity-clearance-guide/)
