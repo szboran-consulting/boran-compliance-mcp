@@ -181,3 +181,6 @@ Full bilingual quickstart tutorial & live browser playground:
   - [新加坡资源可持续法实操：包装申报、3R 计划与饮料容器押金标识](https://www.szboran.cn/guide/sg-rsa-packaging-reporting-3r-plan-guide/)
   - [日本供应链尊重人权指南实操：政策承诺、影响识别与 2023 年实务参考资料](https://www.szboran.cn/guide/jp-meti-human-rights-due-diligence-guidelines-guide/)
   - [印度 BIS 强制认证实操：质量管制令、ISI 标志、CRS 与境外制造商授权代表](https://www.szboran.cn/guide/in-bis-compulsory-certification-qco-fmcs-guide/)
+  - [台湾 BSMI 商品检验实操：验证登录、符合性声明与检验标识](https://www.szboran.cn/guide/tw-bsmi-commodity-inspection-rpc-guide/)
+  - [印尼 SNI 强制认证实操：自愿与强制、SPPT 与 SNI 标志](https://www.szboran.cn/guide/id-sni-compulsory-certification-sppt-guide/)
+  - [越南商品标示政令实操：越语强制项、责任主体与原产地写法](https://www.szboran.cn/guide/vn-decree-43-goods-labeling-origin-guide/)
