@@ -147,3 +147,7 @@ Full bilingual quickstart tutorial & live browser playground:
   - [欧盟数据法案 Data Act (EU) 2023/2854 实操：联网产品 2026-09-12 数据可获取设计、售前告知与第三方共享清单](https://www.szboran.cn/guide/eu-data-act-2023-2854-connected-product-data-access-guide/)
   - [欧盟强迫劳动产品禁令 (EU) 2024/3015 实操：投放与远程销售、调查时限与海关扣留清单](https://www.szboran.cn/guide/eu-forced-labour-regulation-2024-3015-product-ban-guide/)
   - [欧盟企业可持续尽职调查指令 CSDDD (EU) 2024/1760 实操：现行门槛、活动链、识别评估与金钱罚则清单](https://www.szboran.cn/guide/eu-csddd-2024-1760-corporate-sustainability-due-diligence-guide/)
+  - [美国 CPSC eFiling 实操：进口 GCC/CPC 证书数据、PGA Message Set 与 2026-07-08 节点](https://www.szboran.cn/guide/us-cpsc-efiling-gcc-pga-message-set-guide/)
+  - [PFAS 限制总表：法国 2025-188、欧盟 PFHxA（(EU) 2024/2462）与投放节点](https://www.szboran.cn/guide/eu-france-pfas-2025-188-pfhxa-2024-2462-guide/)
+  - [欧盟建筑产品新法规 (EU) 2024/3110 实操：性能声明、CE 与数字产品护照](https://www.szboran.cn/guide/eu-cpr-2024-3110-construction-products-dopc-dpp-guide/)
+  - [欧盟维修权指令 (EU) 2024/1799 实操：附件 II、制造商维修义务与信息表](https://www.szboran.cn/guide/eu-right-to-repair-2024-1799-annex-ii-guide/)
