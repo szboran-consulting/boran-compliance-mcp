@@ -175,3 +175,6 @@ Full bilingual quickstart tutorial & live browser playground:
   - [日本化审法实操：新化学物质申报、官报整理编号与 2025-04-01 样式](https://www.szboran.cn/guide/jp-cscl-chemical-substances-control-law-guide/)
   - [韩国 K-REACH 实操：1 吨注册、新物质申报与境内代理人](https://www.szboran.cn/guide/kr-k-reach-chemical-registration-or-guide/)
   - [瑞士债法典 964a–c 实操：非财务报告、气候信息披露与 TCFD 推定](https://www.szboran.cn/guide/ch-co-964a-nonfinancial-climate-report-guide/)
+  - [土耳其 KKDIK 实操：分档注册、土耳其境内代理人与 2026 年 12 月延期窗口](https://www.szboran.cn/guide/tr-kkdik-chemical-registration-or-guide/)
+  - [加拿大 CCPSA 实操：第 14 条事件报告、两日通报与十日书面报告](https://www.szboran.cn/guide/ca-ccpsa-consumer-product-incident-reporting-guide/)
+  - [加州 SB 253 / SB 261 实操：范围 1·2 披露、范围 3 与财务风险报告的法院边界](https://www.szboran.cn/guide/us-ca-sb253-sb261-climate-disclosure-guide/)
