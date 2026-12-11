@@ -163,3 +163,6 @@ Full bilingual quickstart tutorial & live browser playground:
   - [英国现代奴隶制法 2015 第 54 条实操：年度声明、首页链接与董事会批准](https://www.szboran.cn/guide/uk-modern-slavery-act-2015-s54-statement-guide/)
   - [挪威透明度法 Åpenhetsloven 实操：尽职调查、6 月 30 日公开说明与信息公开请求](https://www.szboran.cn/guide/no-apenhetsloven-transparency-act-supplier-guide/)
   - [美国雷斯法案实操：植物产品进口申报、APHIS 声明与应有注意](https://www.szboran.cn/guide/us-lacey-act-plant-product-import-declaration-guide/)
+  - [澳大利亚现代奴隶制法 2018 实操：报告实体、六个月内交声明与登记册](https://www.szboran.cn/guide/au-modern-slavery-act-2018-statement-guide/)
+  - [加州供应链透明度法 SB 657 实操：零售商与制造商网站五项披露](https://www.szboran.cn/guide/us-ca-sb657-supply-chain-transparency-act-guide/)
+  - [法国 2017 企业尽职调查法实操：vigilance 计划、员工门槛与民事救济](https://www.szboran.cn/guide/fr-devoir-de-vigilance-2017-due-diligence-guide/)
