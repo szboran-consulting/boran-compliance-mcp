@@ -172,3 +172,6 @@ Full bilingual quickstart tutorial & live browser playground:
   - [日本清洁木材法实操：第1种事业者合法性确认、记录保存与 2025-04-01 改正](https://www.szboran.cn/guide/jp-clean-wood-act-legality-confirmation-guide/)
   - [英国 UKTR 实操：大不列颠木材投放尽职调查与森林风险商品咨询边界](https://www.szboran.cn/guide/uk-timber-regulation-uktr-due-diligence-guide/)
   - [瑞士 VSoTr 实操：冲突地区 3TG、童工尽职调查与债法典报告义务](https://www.szboran.cn/guide/ch-vsotr-conflict-minerals-child-labour-guide/)
+  - [日本化审法实操：新化学物质申报、官报整理编号与 2025-04-01 样式](https://www.szboran.cn/guide/jp-cscl-chemical-substances-control-law-guide/)
+  - [韩国 K-REACH 实操：1 吨注册、新物质申报与境内代理人](https://www.szboran.cn/guide/kr-k-reach-chemical-registration-or-guide/)
+  - [瑞士债法典 964a–c 实操：非财务报告、气候信息披露与 TCFD 推定](https://www.szboran.cn/guide/ch-co-964a-nonfinancial-climate-report-guide/)
