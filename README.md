@@ -190,3 +190,6 @@ Full bilingual quickstart tutorial & live browser playground:
   - [南非 NRCS 强制规范实操：VC 清单、授权书 LoA 与境内申请人](https://www.szboran.cn/guide/za-nrcs-compulsory-specification-loa-guide/)
   - [印度 FSSAI 食品进口实操：中央许可、FICS 清关与无异议证明](https://www.szboran.cn/guide/in-fssai-food-import-license-fics-guide/)
   - [智利 SEC 电气安全认证实操：DS 298、试验协议与 SEC 标志](https://www.szboran.cn/guide/cl-sec-electrical-safety-certification-guide/)
+  - [新加坡家电 SAFETY Mark 实操：受管制货品、注册供应商与符合性证书](https://www.szboran.cn/guide/sg-controlled-goods-safety-mark-guide/)
+  - [日本家庭用品品质表示法实操：指定品目、日文表示事项与表示者](https://www.szboran.cn/guide/jp-household-goods-quality-labeling-act-guide/)
+  - [哥伦比亚 RETIE 实操：产品符合性证书、装置检查与 ONAC 认可机构](https://www.szboran.cn/guide/co-retie-electrical-product-conformity-guide/)
