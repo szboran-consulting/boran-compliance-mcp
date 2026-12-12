@@ -220,3 +220,6 @@ Full bilingual quickstart tutorial & live browser playground:
 - [刚果(金) OCC 实操：装运前核验、第 003/2017 号部令与核验证明](https://www.szboran.cn/guide/cd-occ-pcae-certificate-of-conformity-guide/)
 - [加蓬 AGANOR 实操：PROGEC 符合性评价、第 0227/2014 号政令与符合性证书](https://www.szboran.cn/guide/ga-aganor-progec-certificate-of-conformity-guide/)
 - [安哥拉 INIQ 实操：第 95/21 号总统令、原 IANORQ 与电气产品符合性](https://www.szboran.cn/guide/ao-iniq-ianorq-electrical-conformity-guide/)
+- [纳米比亚 NSI 实操：第 18/2005 号标准法、符合性标志与强制标准](https://www.szboran.cn/guide/na-nsi-standards-mark-electrical-conformity-guide/)
+- [马拉维 MBS 实操：强制标准、进口质量监测与批次符合性证书](https://www.szboran.cn/guide/mw-mbs-iqms-import-quality-certificate-guide/)
+- [津巴布韦 SAZ 实操：CBCA 装运前符合性、第 35/2024 号法定文告与符合性证书](https://www.szboran.cn/guide/zw-saz-cbca-certificate-of-conformity-guide/)
