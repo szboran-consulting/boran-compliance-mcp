@@ -202,3 +202,6 @@ Full bilingual quickstart tutorial & live browser playground:
   - [肯尼亚 KEBS PVoC 实操：装运前符合性、路径 A/B/C 与符合性证书](https://www.szboran.cn/guide/ke-kebs-pvoc-certificate-of-conformity-guide/)
   - [巴西 INMETRO 家电实操：第 148/2022 号部令、OCP 与符合性标志](https://www.szboran.cn/guide/br-inmetro-household-appliance-portaria-148-guide/)
   - [秘鲁电气产品实操：技术规程、INACAL 认可机构与能效标签](https://www.szboran.cn/guide/pe-electrical-technical-regulation-inacal-guide/)
+  - [摩洛哥 Cم（CMIM）实操：第 24-09 号法律、低压电气与符合性标志](https://www.szboran.cn/guide/ma-cmim-law-24-09-electrical-conformity-guide/)
+  - [加纳 GSA EASYPASS 实操：装运前符合性、路径 A/B/C 与符合性证书](https://www.szboran.cn/guide/gh-gsa-easypass-pvoc-conformity-guide/)
+  - [坦桑尼亚 TBS PVoC 实操：装运前符合性、路径 A/B/C 与符合性证书](https://www.szboran.cn/guide/tz-tbs-pvoc-certificate-of-conformity-guide/)
