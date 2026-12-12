@@ -205,3 +205,6 @@ Full bilingual quickstart tutorial & live browser playground:
   - [摩洛哥 Cم（CMIM）实操：第 24-09 号法律、低压电气与符合性标志](https://www.szboran.cn/guide/ma-cmim-law-24-09-electrical-conformity-guide/)
   - [加纳 GSA EASYPASS 实操：装运前符合性、路径 A/B/C 与符合性证书](https://www.szboran.cn/guide/gh-gsa-easypass-pvoc-conformity-guide/)
   - [坦桑尼亚 TBS PVoC 实操：装运前符合性、路径 A/B/C 与符合性证书](https://www.szboran.cn/guide/tz-tbs-pvoc-certificate-of-conformity-guide/)
+  - [乌干达 UNBS PVoC 实操：装运前符合性、路径 A/B/C/D 与符合性证书](https://www.szboran.cn/guide/ug-unbs-pvoc-certificate-of-conformity-guide/)
+  - [科特迪瓦 VOC 实操：装运前符合性、第 2016-1152 号政令与符合性证书](https://www.szboran.cn/guide/ci-voc-certificate-of-conformity-guide/)
+  - [突尼斯 INNORPI 实操：2009 年第 38 号法律、NT 标志与进口电气符合性](https://www.szboran.cn/guide/tn-innorpi-nt-electrical-conformity-guide/)
