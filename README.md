@@ -208,3 +208,6 @@ Full bilingual quickstart tutorial & live browser playground:
   - [乌干达 UNBS PVoC 实操：装运前符合性、路径 A/B/C/D 与符合性证书](https://www.szboran.cn/guide/ug-unbs-pvoc-certificate-of-conformity-guide/)
   - [科特迪瓦 VOC 实操：装运前符合性、第 2016-1152 号政令与符合性证书](https://www.szboran.cn/guide/ci-voc-certificate-of-conformity-guide/)
   - [突尼斯 INNORPI 实操：2009 年第 38 号法律、NT 标志与进口电气符合性](https://www.szboran.cn/guide/tn-innorpi-nt-electrical-conformity-guide/)
+- [阿尔及利亚 IANOR 实操：第 17-62 号政令、「ج م」符合性标志与电气产品](https://www.szboran.cn/guide/dz-ianor-mj-electrical-conformity-guide/)
+- [巴西 ANATEL 实操：第 715/2019 号决议、指定认证机构与电信产品核准](https://www.szboran.cn/guide/br-anatel-homologation-telecom-guide/)
+- [埃塞俄比亚 ESA/IES 实操：强制标准、ECAE 装运前符合性与符合性证书](https://www.szboran.cn/guide/et-esa-ecae-pvoc-certificate-of-conformity-guide/)
