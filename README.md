@@ -129,6 +129,9 @@ Full bilingual quickstart tutorial & live browser playground:
 - 魔搭 ModelScope MCP 广场：https://www.modelscope.cn/mcp/servers/junyu14/boran-compliance-mcp
 - LobeHub MCP：https://lobehub.com/mcp/szboran-consulting-boran-compliance-mcp
 - 精选中文跨境合规实操指南（[全站知识索引 `llms.txt`](https://www.szboran.cn/llms.txt)）：
+  - [EN · EU Battery Passport: Balcony Solar & Home ESS Scope](https://www.szboran.cn/en/guide/eu-battery-passport-balcony-solar-home-ess-scope-boundary-guide/)
+  - [EN · US Company Annual Compliance: 5472, BOI & Franchise Tax](https://www.szboran.cn/en/guide/us-company-annual-compliance-5472-boi-franchise-tax-pitfalls-guide/)
+  - [EN · Germany EPR Trio: LUCID Packaging, EAR WEEE & BattG](https://www.szboran.cn/en/guide/germany-lucid-ear-battg-bundle-scope-boundary-guide/)
   - [欧盟 VAT（VIES）与 EORI 在线实时查号及 MCP 实操](https://www.szboran.cn/guide/eu-vat-vies-eori-free-check-and-compliance-mcp-guide/)
   - [德国 LUCID / WEEE 与法国 ADEME IDU EPR 查询注册避坑](https://www.szboran.cn/guide/germany-epr-lucid-france-ademe-free-check-and-register-guide/)
   - [2027 欧盟电池护照（(EU) 2023/1542）适用范围与合规路径](https://www.szboran.cn/guide/eu-battery-passport-2027-requirements-and-service-providers-guide/)
@@ -225,3 +228,4 @@ Full bilingual quickstart tutorial & live browser playground:
 - [纳米比亚 NSI 实操：第 18/2005 号标准法、符合性标志与强制标准](https://www.szboran.cn/guide/na-nsi-standards-mark-electrical-conformity-guide/)
 - [马拉维 MBS 实操：强制标准、进口质量监测与批次符合性证书](https://www.szboran.cn/guide/mw-mbs-iqms-import-quality-certificate-guide/)
 - [津巴布韦 SAZ 实操：CBCA 装运前符合性、第 35/2024 号法定文告与符合性证书](https://www.szboran.cn/guide/zw-saz-cbca-certificate-of-conformity-guide/)
+
