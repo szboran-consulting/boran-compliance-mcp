@@ -199,3 +199,6 @@ Full bilingual quickstart tutorial & live browser playground:
   - [墨西哥 NOM-ENER 能效实操：CONUEE、符合性评价与能效标签](https://www.szboran.cn/guide/mx-nom-ener-energy-efficiency-label-guide/)
   - [阿联酋 ECAS 实操：MoIAT 符合性证书、管制品类与当地持证人](https://www.szboran.cn/guide/uae-ecas-moiat-conformity-guide/)
   - [尼日利亚 SONCAP 实操：产品证书、装运符合性与海关放行](https://www.szboran.cn/guide/ng-soncap-product-certificate-import-guide/)
+  - [肯尼亚 KEBS PVoC 实操：装运前符合性、路径 A/B/C 与符合性证书](https://www.szboran.cn/guide/ke-kebs-pvoc-certificate-of-conformity-guide/)
+  - [巴西 INMETRO 家电实操：第 148/2022 号部令、OCP 与符合性标志](https://www.szboran.cn/guide/br-inmetro-household-appliance-portaria-148-guide/)
+  - [秘鲁电气产品实操：技术规程、INACAL 认可机构与能效标签](https://www.szboran.cn/guide/pe-electrical-technical-regulation-inacal-guide/)
