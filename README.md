@@ -214,3 +214,6 @@ Full bilingual quickstart tutorial & live browser playground:
 - [卢旺达 RSB 实操：第 50/2013 号法律、S-Mark 与强制标准](https://www.szboran.cn/guide/rw-rsb-smark-electrical-conformity-guide/)
 - [赞比亚 ZABS/ZCSA 实操：第 4/2017 号标准法、强制标准与符合性标志](https://www.szboran.cn/guide/zm-zabs-zcsa-compulsory-standards-guide/)
 - [喀麦隆 ANOR 实操：PECAE 装运前符合性、第 2015/1875 号政令与符合性证书](https://www.szboran.cn/guide/cm-anor-pecae-certificate-of-conformity-guide/)
+- [塞内加尔 ASN 实操：第 2002-746 号政令、NS-Qualité 与进口符合性](https://www.szboran.cn/guide/sn-asn-ns-qualite-electrical-conformity-guide/)
+- [博茨瓦纳 BOBS 实操：强制标准条例 SCSR、符合性证书与标准标志](https://www.szboran.cn/guide/bw-bobs-scsr-compulsory-standards-guide/)
+- [莫桑比克 INNOQ 实操：PAC 符合性评价、第 8/2022 号政令与符合性证书](https://www.szboran.cn/guide/mz-innoq-pac-certificate-of-conformity-guide/)
