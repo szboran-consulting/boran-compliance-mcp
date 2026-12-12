@@ -196,3 +196,6 @@ Full bilingual quickstart tutorial & live browser playground:
   - [阿根廷低压电气安全实操：第 16/2025 号决议、符合性声明与认可认证机构](https://www.szboran.cn/guide/ar-electrical-safety-res-16-2025-iram-guide/)
   - [以色列官方标准实操：1953 年标准法、进口组别与 SI 标志](https://www.szboran.cn/guide/il-sii-official-standards-import-groups-guide/)
   - [埃及 GOEIC 进口符合性实操：工厂登记、检查证书与第 43 号部令](https://www.szboran.cn/guide/eg-goeic-factory-registration-coi-guide/)
+  - [墨西哥 NOM-ENER 能效实操：CONUEE、符合性评价与能效标签](https://www.szboran.cn/guide/mx-nom-ener-energy-efficiency-label-guide/)
+  - [阿联酋 ECAS 实操：MoIAT 符合性证书、管制品类与当地持证人](https://www.szboran.cn/guide/uae-ecas-moiat-conformity-guide/)
+  - [尼日利亚 SONCAP 实操：产品证书、装运符合性与海关放行](https://www.szboran.cn/guide/ng-soncap-product-certificate-import-guide/)
