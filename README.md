@@ -211,3 +211,6 @@ Full bilingual quickstart tutorial & live browser playground:
 - [阿尔及利亚 IANOR 实操：第 17-62 号政令、「ج م」符合性标志与电气产品](https://www.szboran.cn/guide/dz-ianor-mj-electrical-conformity-guide/)
 - [巴西 ANATEL 实操：第 715/2019 号决议、指定认证机构与电信产品核准](https://www.szboran.cn/guide/br-anatel-homologation-telecom-guide/)
 - [埃塞俄比亚 ESA/IES 实操：强制标准、ECAE 装运前符合性与符合性证书](https://www.szboran.cn/guide/et-esa-ecae-pvoc-certificate-of-conformity-guide/)
+- [卢旺达 RSB 实操：第 50/2013 号法律、S-Mark 与强制标准](https://www.szboran.cn/guide/rw-rsb-smark-electrical-conformity-guide/)
+- [赞比亚 ZABS/ZCSA 实操：第 4/2017 号标准法、强制标准与符合性标志](https://www.szboran.cn/guide/zm-zabs-zcsa-compulsory-standards-guide/)
+- [喀麦隆 ANOR 实操：PECAE 装运前符合性、第 2015/1875 号政令与符合性证书](https://www.szboran.cn/guide/cm-anor-pecae-certificate-of-conformity-guide/)
