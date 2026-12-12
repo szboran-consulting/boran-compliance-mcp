@@ -193,3 +193,6 @@ Full bilingual quickstart tutorial & live browser playground:
   - [新加坡家电 SAFETY Mark 实操：受管制货品、注册供应商与符合性证书](https://www.szboran.cn/guide/sg-controlled-goods-safety-mark-guide/)
   - [日本家庭用品品质表示法实操：指定品目、日文表示事项与表示者](https://www.szboran.cn/guide/jp-household-goods-quality-labeling-act-guide/)
   - [哥伦比亚 RETIE 实操：产品符合性证书、装置检查与 ONAC 认可机构](https://www.szboran.cn/guide/co-retie-electrical-product-conformity-guide/)
+  - [阿根廷低压电气安全实操：第 16/2025 号决议、符合性声明与认可认证机构](https://www.szboran.cn/guide/ar-electrical-safety-res-16-2025-iram-guide/)
+  - [以色列官方标准实操：1953 年标准法、进口组别与 SI 标志](https://www.szboran.cn/guide/il-sii-official-standards-import-groups-guide/)
+  - [埃及 GOEIC 进口符合性实操：工厂登记、检查证书与第 43 号部令](https://www.szboran.cn/guide/eg-goeic-factory-registration-coi-guide/)
