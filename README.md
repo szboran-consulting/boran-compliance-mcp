@@ -217,3 +217,6 @@ Full bilingual quickstart tutorial & live browser playground:
 - [塞内加尔 ASN 实操：第 2002-746 号政令、NS-Qualité 与进口符合性](https://www.szboran.cn/guide/sn-asn-ns-qualite-electrical-conformity-guide/)
 - [博茨瓦纳 BOBS 实操：强制标准条例 SCSR、符合性证书与标准标志](https://www.szboran.cn/guide/bw-bobs-scsr-compulsory-standards-guide/)
 - [莫桑比克 INNOQ 实操：PAC 符合性评价、第 8/2022 号政令与符合性证书](https://www.szboran.cn/guide/mz-innoq-pac-certificate-of-conformity-guide/)
+- [刚果(金) OCC 实操：装运前核验、第 003/2017 号部令与核验证明](https://www.szboran.cn/guide/cd-occ-pcae-certificate-of-conformity-guide/)
+- [加蓬 AGANOR 实操：PROGEC 符合性评价、第 0227/2014 号政令与符合性证书](https://www.szboran.cn/guide/ga-aganor-progec-certificate-of-conformity-guide/)
+- [安哥拉 INIQ 实操：第 95/21 号总统令、原 IANORQ 与电气产品符合性](https://www.szboran.cn/guide/ao-iniq-ianorq-electrical-conformity-guide/)
