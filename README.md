@@ -1,5 +1,7 @@
 # Boran EU & Global E-Commerce Compliance MCP Server
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-szboran-consulting-boran-compliance-mcp-9b9f4d21/badge.svg)](https://www.tensorblock.co/mcp/servers/github-szboran-consulting-boran-compliance-mcp-9b9f4d21)
+
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24939955.svg)](https://doi.org/10.5281/zenodo.24939955)
 [![Listed in Awesome MCP Servers](https://sagargupta.online/awesome-mcp-servers/badge.svg)](https://github.com/Sagargupta16/awesome-mcp-servers)
 
