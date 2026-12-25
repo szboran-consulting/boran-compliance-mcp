@@ -422,4 +422,7 @@ Full bilingual quickstart tutorial & live browser playground:
 - [纳米比亚 NSI 实操：第 18/2005 号标准法、符合性标志与强制标准](https://www.szboran.cn/guide/na-nsi-standards-mark-electrical-conformity-guide/)
 - [马拉维 MBS 实操：强制标准、进口质量监测与批次符合性证书](https://www.szboran.cn/guide/mw-mbs-iqms-import-quality-certificate-guide/)
 - [津巴布韦 SAZ 实操：CBCA 装运前符合性、第 35/2024 号法定文告与符合性证书](https://www.szboran.cn/guide/zw-saz-cbca-certificate-of-conformity-guide/)
-
+- [欧盟《网络韧性法案》（CRA (EU) 2024/2847）：联网硬件分档、2026-09-11 上报与 2027-12-11 全面适用](https://www.szboran.cn/guide/eu-cyber-resilience-act-cra-2024-2847-connected-product-compliance-guide/)
+- [欧盟《数据法案》（Data Act (EU) 2023/2854）：联网产品数据可获取设计、售前告知与第三方共享](https://www.szboran.cn/guide/eu-data-act-2023-2854-connected-product-data-access-guide/)
+- [欧盟强迫劳动产品禁令（(EU) 2024/3015）：投放/出口禁令、远程销售、调查与海关扣留](https://www.szboran.cn/guide/eu-forced-labour-regulation-2024-3015-product-ban-guide/)
+- [欧盟企业可持续尽职调查指令（CSDDD (EU) 2024/1760）：现行合并文本门槛、活动链与合规边界](https://www.szboran.cn/guide/eu-csddd-2024-1760-corporate-sustainability-due-diligence-guide/)
