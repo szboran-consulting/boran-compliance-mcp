@@ -352,7 +352,7 @@ Full bilingual quickstart tutorial & live browser playground:
 - [英国 EPR 包装法小型生产者门槛、WEEE 与电池法清单](https://www.szboran.cn/guide/uk-epr-packaging-small-producer-threshold-weee-battery-guide/)
 - [欧盟电池法第 11 条便携电池可拆卸与二维码排查指南](https://www.szboran.cn/guide/eu-battery-passport-portable-art-11-removability-and-qr-guide/)
 - [欧盟 GPSR 内部风险评估与技术文档留存实操清单](https://www.szboran.cn/guide/eu-gpsr-risk-assessment-and-technical-documentation-file-guide/)
-- [欧盟 GPSR SafetyGate 召回通报与欧代协查边界](https://www.szboran.cn/guide/eu-gpsr-safety-gate-recall-notification-and-ar-duty-sop-guide/)
+- [欧盟 GPSR SafetyGate 召回通报与欧代协查边界](https://www.szboran.cn/guide/eu-gpsr-safetygate-recall-notification-and-ar-duty-sop-guide/)
 - [英国 UKCA 与 CE 标志适用边界、英代标签与声明对照](https://www.szboran.cn/guide/ukca-vs-ce-marking-great-britain-indefinite-recognition-guide/)
 - [美国 FCC SDoC 与 FCC ID 分界：蓝牙、Wi-Fi 与充电器](https://www.szboran.cn/guide/us-fcc-sdoc-vs-fcc-id-wireless-and-digital-device-scope-guide/)
 - [美国儿童产品 CPC 证书、实验室资质与 eFiling 清单](https://www.szboran.cn/guide/us-cpsc-cpc-children-product-certificate-efiling-checklist-guide/)
