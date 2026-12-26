@@ -352,7 +352,7 @@ Full bilingual quickstart tutorial & live browser playground:
 - [法国 DIY 园艺、运动休闲、玩具、灯泡与建材 IDU 对照](https://www.szboran.cn/guide/france-epr-diy-garden-sport-leisure-toys-bulb-pmcb-idu-guide/)
 - [罗马尼亚月度电池法、WEEE 回收边界与 eMAG 同步清单](https://www.szboran.cn/guide/romania-epr-monthly-battery-weee-compliance-and-emag-guide/)
 - [欧盟 GPSR 内部风险评估与 10 年技术文件留存清单](https://www.szboran.cn/guide/eu-gpsr-internal-risk-assessment-and-technical-file-10-year-guide/)
-- [欧盟 GPSR SafetyGate 召回通报与消费者补救处置清单](https://www.szboran.cn/guide/eu-gpsr-safety-gate-recall-and-remedy-notice-sop-guide/)
+- [欧盟 GPSR SafetyGate 召回通报与消费者补救处置清单](https://www.szboran.cn/guide/eu-gpsr-safetygate-recall-and-remedy-notice-sop-guide/)
 - [美国 FCC SDoC 与 FCC ID 无线产品分类与标签核对清单](https://www.szboran.cn/guide/us-fcc-sdoc-vs-fcc-id-wireless-product-compliance-guide/)
 - [加拿大 IC（ISED）无线认证与英法双语包装标识实操清单](https://www.szboran.cn/guide/canada-ic-ised-wireless-certification-and-bilingual-label-guide/)
 - [美国 UL 测试报告与 UL 认证在亚马逊带电类目审核对照](https://www.szboran.cn/guide/us-ul-test-report-vs-ul-listing-amazon-electrical-safety-guide/)
