@@ -385,4 +385,4 @@ Full bilingual quickstart tutorial & live browser playground:
 - [欧盟 PPWR 包装法规 2026 年 8 月全面适用：减量、可回收与标识清单](https://www.szboran.cn/guide/eu-ppwr-2026-august-packaging-minimization-and-label-guide/)
 - [欧盟电池护照实施法案 (EU) 2026/1778 与 2026/1736 海关核验指南](https://www.szboran.cn/guide/eu-battery-passport-2026-impl-reg-1778-and-1736-customs-guide/)
 - [英国包装法 EPR（pEPR）数据报送与脱欧后 UKCA/CE 并行动态指南](https://www.szboran.cn/guide/uk-packaging-epr-2026-pepr-data-reporting-and-ukca-update-guide/)
-- [欧盟消费品安全预警系统与新产品责任指令对跨境卖家影响指南](https://www.szboran.cn/guide/eu-gpsr-safety-gate-recall-and-product-liability-directive-guide/)
+- [欧盟消费品安全预警系统与新产品责任指令对跨境卖家影响指南](https://www.szboran.cn/guide/eu-gpsr-safety-alert-recall-and-product-liability-directive-guide/)
