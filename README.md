@@ -342,7 +342,7 @@ Full bilingual quickstart tutorial & live browser playground:
 - [欧盟 CBAM 2026 正式期授权申报人资质与碳排放核算清单](https://www.szboran.cn/guide/eu-cbam-2026-definitive-period-authorized-declarant-certificate/)
 - [欧盟海关改革与取消小额关税免税门槛：跨境直邮与海外仓前瞻](https://www.szboran.cn/guide/eu-definitive-customs-reform-150-eur-duty-exemption-abolition/)
 - [欧盟 ESPR 生态设计 2026–2030 工作计划与数字护照排期](https://www.szboran.cn/guide/eu-espr-digital-product-passport-2026-2030-working-plan-sectors/)
-- [欧盟 GPSR Safety Business Gateway 主动召回通报实操](https://www.szboran.cn/guide/eu-gpsr-safety-gate-business-gateway-voluntary-recall-notice-sop/)
+- [欧盟 GPSR Safety SafetyBusinessPortal 主动召回通报实操](https://www.szboran.cn/guide/eu-gpsr-safetygate-business-portal-voluntary-recall-notice-sop/)
 - [欧盟 IOSS 内含价值边界、拆单合箱风险与清关核验](https://www.szboran.cn/guide/eu-ioss-150-eur-intrinsic-value-split-shipment-audit-guide/)
 - [欧盟 LVD 低电压与 EMC 电磁兼容技术文档 10 年留存核对清单](https://www.szboran.cn/guide/eu-lvd-2014-35-eu-emc-2014-30-eu-technical-file-10yr-audit-sop/)
 - [欧盟 RoHS 2.0、REACH SVHC 0.1% 与 SCIP 申报实操](https://www.szboran.cn/guide/eu-rohs-2011-65-eu-reach-svhc-scip-database-submission-guide/)
