@@ -353,7 +353,7 @@ Full bilingual quickstart tutorial & live browser playground:
 - [法国建材五金 EPR（PMCB）登记、IDU 绑定与年度申报实操](https://www.szboran.cn/guide/eu-france-pmcb-construction-building-materials-epr-2027/)
 - [德国一次性塑料基金（EWKFonds）品目界定与年度净重申报](https://www.szboran.cn/guide/eu-germany-ewkfonds-single-use-plastic-fund-filing-2027/)
 - [德国 OSS 与本土 VAT 混合申报拆分：泛欧调拨与远程销售边界](https://www.szboran.cn/guide/eu-germany-oss-amazon-pan-eu-vat-filing-split-2027/)
-- [欧盟安全预警（原 RAPEX）与 GPSR 召回响应流程](https://www.szboran.cn/guide/eu-gpsr-safety-gate-rapex-product-recall-response-2027/)
+- [欧盟安全预警（原 RAPEX）与 GPSR 召回响应流程](https://www.szboran.cn/guide/eu-gpsr-rapex-product-recall-alert-response-2027/)
 - [欧盟 IOSS 小包直邮税务登记、清关传码与月报实操指南](https://www.szboran.cn/guide/eu-ioss-150-euro-direct-mail-vat-monthly-filing-2027/)
 - [意大利 WEEE（Registro AEE）非本土卖家授权代表与年报](https://www.szboran.cn/guide/eu-italy-registro-aee-weee-authorized-rep-filing-2027/)
 - [意大利 SRL 公司设立、税号与 PEC 官方电子邮箱运维实操](https://www.szboran.cn/guide/eu-italy-srl-company-pec-codice-fiscale-setup-2027/)
